@@ -34,3 +34,15 @@ librelane librelane/config.json
 | **RTL & TB** | Python, Verilator, Icarus | Golden Model `7/7 PASS`, Lint `0` error, TB `13/13 PASS` (`8/8` state) |
 | **FPGA** | Quartus Prime 25.1 (Cyclone V) | `143` ALM (`<1%`), `77` reg (`17` core), `Fmax = 155,35 MHz`, `428,56 mW` |
 | **ASIC** | LibreLane v3.0.17 (Sky130A) | `320` std cell (`17` FF), Die `77,32 × 88,04 µm`, Setup `+7,4019 ns`, `397,02 µW`, DRC/LVS `0` |
+
+## Tim Pengembang
+
+**Program Studi S1 Teknik Komputer — Fakultas Teknik Elektro — Universitas Telkom, Bandung**
+
+| Nama Mahasiswa | NIM |
+| :--- | :--- |
+| **Alfahri Suhaimi** | `101032580002` |
+| **Josua** | `101032580017` |
+| **Jibril** | `101032580021` |
+| **Rizki** | `101032580021` |
+---
