@@ -41,8 +41,8 @@ librelane librelane/config.json
 
 | Nama Mahasiswa | NIM |
 | :--- | :--- |
-| **Alfahri Suhaimi** | `101032580002` |
-| **Josua** | `101032580017` |
-| **Jibril** | `101032580021` |
+| **Alfahri Suhaimi** | `101032580003` |
+| **Josua S Kembaren** | `101032580017` |
+| **Jibril Taqy** | `101032580021` |
 | **Rizki** | `101032580021` |
 ---
