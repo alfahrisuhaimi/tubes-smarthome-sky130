@@ -1,0 +1,15 @@
+{
+    "DESIGN_NAME": "smarthome_core",
+    "VERILOG_FILES": [
+        "dir::../src/smarthome_core.sv"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 20.0,
+    "FP_CORE_UTIL": 45,
+    "PL_TARGET_DENSITY_PCT": 55,
+    "RUN_CTS": true,
+    "RUN_LVS": true,
+    "RUN_MAGIC_DRC": true,
+    "RUN_KLAYOUT_DRC": true,
+    "RUN_ANTENNA_REPAIR": true
+}

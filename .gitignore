@@ -1,0 +1,38 @@
+# Archives & large local documents
+*.rar
+*.zip
+*.docx
+Laporan_Tubes_SmartHome_Sky130_Kelompok8.pdf
+
+# Simulation outputs
+tb/sim.vvp
+tb/*.vcd
+
+# Quartus FPGA build artifacts
+fpga/db/
+fpga/incremental_db/
+fpga/simulation/
+fpga/output_files/*
+!fpga/output_files/*.summary
+fpga/*.qws
+fpga/c5_pin_model_dump.txt
+
+# DESim / Questa compiled work library
+desim_smarthome/sim/work/
+desim_smarthome/sim/*.vstf
+
+# LibreLane intermediate runs (keep only config + final deliverables)
+librelane/runs/*
+!librelane/runs/RUN_2026-12-15_11-10-04/
+librelane/runs/RUN_2026-12-15_11-10-04/*
+!librelane/runs/RUN_2026-12-15_11-10-04/final/
+librelane/runs/RUN_2026-12-15_11-10-04/final/*
+!librelane/runs/RUN_2026-12-15_11-10-04/final/metrics.json
+!librelane/runs/RUN_2026-12-15_11-10-04/final/gds/
+!librelane/runs/RUN_2026-12-15_11-10-04/final/render/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
